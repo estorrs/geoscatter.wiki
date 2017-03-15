@@ -5,6 +5,8 @@
 
 
 ### Methods
+* __init__(self, apiKey, cPoint, zoom=7, imgSize=256, mapLabels=False):
+* showMap()
 
 ```python
 '''
@@ -34,5 +36,4 @@ show the map
 '''
 def showMap(self):
 ```
-
 
