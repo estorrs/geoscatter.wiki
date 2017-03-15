@@ -26,6 +26,8 @@ def __init__(self, apiKey, cPoint, zoom=7, imgSize=256, mapLabels=False):
 * mapLabels
 	* whether map labels are displayed on the map
 
+ 
+
 
 ```python
 '''
@@ -33,6 +35,8 @@ show the map
 '''
 def showMap(self):
 ```
+
+
 
 
 ```python
@@ -50,3 +54,35 @@ def addPoints(self, pts, c='b', s=2, marker="o", edgecolors="none", alpha=1.0):
 * c
     * the color of the points
         * for more information see matplotlib's [color](http://matplotlib.org/examples/color/colormaps_reference.html) documentation 
+* s
+    * the size of the points in pixels
+* marker
+    * the shape of the points
+        * for more information see matplotlib's [marker](http://matplotlib.org/api/markers_api.html) documentation
+* edgecolors
+    * the border of the points
+        * for more information see matplotlib's [scatter plot](http://matplotlib.org/devdocs/api/_as_gen/matplotlib.axes.Axes.scatter.html) documentation
+* alpha
+    * the transparency of the points, from 0.0-1.0
+
+
+
+
+```python
+'''
+add heatmap to the map
+'''
+def addHeatmap(self, colorscheme = "coolwarm", alpha = .3, bw = 10.0):
+```
+* colorscheme
+    * the colorscheme of the heatmap
+        * for more information see matplotlib's [colorscheme](http://matplotlib.org/examples/color/colormaps_reference.html) documentation
+* alpha
+    * the transparency of the heatmap, from 0.0-1.0
+* bw
+    * the bandwidth used with the kernel density estimation
+        * the higher the bandwidth, the smoother the heatmap
+
+
+
+
