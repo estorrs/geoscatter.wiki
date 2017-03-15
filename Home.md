@@ -5,11 +5,6 @@
 
 
 ### Methods
-* [__init__(self, apiKey, cPoint, zoom=7, imgSize=256, mapLabels=False):](#__init__)
-* showMap()
-
-
-#### __init__
 ```python
 '''
 initialize GeoScatter
@@ -39,3 +34,19 @@ show the map
 def showMap(self):
 ```
 
+
+```python
+'''
+add points to the map
+'''
+def addPoints(self, pts, c='b', s=2, marker="o", edgecolors="none", alpha=1.0):
+```
+
+* pts
+    * can be either: 
+        * a list of GeoPoints to plot
+    * a file name
+        * the name of a file that has two or three fields separated by commas or tabs.  If the file has two fields the fields are latitude followed by longitude.  If the file has three fields the fields are latitude, longitude, and point size 
+* c
+    * the color of the points
+        * for more information see matplotlib's [color](http://matplotlib.org/examples/color/colormaps_reference.html) documentation 
