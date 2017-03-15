@@ -1,4 +1,4 @@
-# geoscatter API  
+# geoscatter API Documentation
  
 
 ## GeoScatter  
