@@ -1,9 +1,16 @@
 # geoscatter API  
  
+***
+
 
 ## GeoScatter  
 
+***
+
 ### Methods  
+
+***
+
 ```python
 '''
 initialize GeoScatter
@@ -28,6 +35,8 @@ def __init__(self, apiKey, cPoint, zoom=7, imgSize=256, mapLabels=False):
   
 
 
+***
+
 
 ```python
 '''
@@ -36,6 +45,8 @@ shows the map
 def showMap(self):
 ```  
   
+
+***
 
 ```python
 '''
@@ -64,6 +75,8 @@ def addPoints(self, pts, c='b', s=2, marker="o", edgecolors="none", alpha=1.0):
     * the transparency of the points, from 0.0-1.0
 
 
+***
+
 
 
 ```python
@@ -81,6 +94,8 @@ def addHeatmap(self, colorscheme = "coolwarm", alpha = .3, bw = 10.0):
     * the bandwidth used with the kernel density estimation
         * the higher the bandwidth, the smoother the heatmap
 
+
+***
 
 
 
