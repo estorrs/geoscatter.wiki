@@ -95,9 +95,9 @@ def addHeatmap(self, colorscheme = "coolwarm", alpha = .3, bw = 10.0):
 ***
 
 
-##GeoPoint
+## GeoPoint
 
-###Attributes
+### Attributes
 * latitude
     * the latitude of the point (float)
 * longitude
@@ -105,7 +105,7 @@ def addHeatmap(self, colorscheme = "coolwarm", alpha = .3, bw = 10.0):
 * magnitude
     * the size of the point
 
-###Methods
+### Methods
 
 ***
 
