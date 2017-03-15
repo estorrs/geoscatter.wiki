@@ -25,18 +25,17 @@ def __init__(self, apiKey, cPoint, zoom=7, imgSize=256, mapLabels=False):
 * mapLabels
 	* whether map labels are displayed on the map  
 
- 
+  
+
 
 
 ```python
 '''
-show the map
+shows the map
 '''
 def showMap(self):
 ```  
-
-
-
+  
 
 ```python
 '''
