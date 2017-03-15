@@ -1,13 +1,10 @@
 # geoscatter API  
  
-***
-
 
 ## GeoScatter  
 
-***
-
 ### Methods  
+
 
 ***
 
@@ -98,4 +95,30 @@ def addHeatmap(self, colorscheme = "coolwarm", alpha = .3, bw = 10.0):
 ***
 
 
+##GeoPoint
 
+###Attributes
+* latitude
+    * the latitude of the point (float)
+* longitude
+    * the longitude of the point (float)
+* magnitude
+    * the size of the point
+
+###Methods
+
+***
+
+```python
+'''
+initialize GeoPoint
+'''
+def __init__(self, lat, lon):
+'''
+* lat
+    * the latitude of the point (float)
+* lon
+    * the longitude of the point (float)
+
+
+***
