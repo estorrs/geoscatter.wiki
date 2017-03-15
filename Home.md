@@ -5,9 +5,11 @@
 
 
 ### Methods
-* __init__(self, apiKey, cPoint, zoom=7, imgSize=256, mapLabels=False):
+* [__init__(self, apiKey, cPoint, zoom=7, imgSize=256, mapLabels=False):](#__init__)
 * showMap()
 
+
+#### __init__
 ```python
 '''
 initialize GeoScatter
