@@ -1,10 +1,9 @@
-# geoscatter API
+# geoscatter API  
  
 
-## GeoScatter
+## GeoScatter  
 
-
-### Methods
+### Methods  
 ```python
 '''
 initialize GeoScatter
@@ -24,7 +23,7 @@ def __init__(self, apiKey, cPoint, zoom=7, imgSize=256, mapLabels=False):
 * imgSize
 	* the width and height of the image
 * mapLabels
-	* whether map labels are displayed on the map
+	* whether map labels are displayed on the map  
 
  
 
@@ -34,7 +33,7 @@ def __init__(self, apiKey, cPoint, zoom=7, imgSize=256, mapLabels=False):
 show the map
 '''
 def showMap(self):
-```
+```  
 
 
 
