@@ -114,7 +114,7 @@ def addHeatmap(self, colorscheme = "coolwarm", alpha = .3, bw = 10.0):
 initialize GeoPoint
 '''
 def __init__(self, lat, lon):
-'''
+```
 * lat
     * the latitude of the point (float)
 * lon
